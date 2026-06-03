@@ -1,0 +1,19 @@
+{
+  "name": "@mattmax/slugify",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "JS slugify",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "slug",
+    "string"
+  ],
+  "author": "Mattmax",
+  "license": "ISC",
+  "dependencies": {
+    "jest": "^30.4.2"
+  }
+}
